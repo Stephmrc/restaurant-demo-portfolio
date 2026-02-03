@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Belle Assiette | Restaurant Français</title>
+    <meta name="description" content="Restaurant français traditionnel au cœur de Paris. Cuisine raffinée, produits frais et ambiance chaleureuse.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">La Belle Assiette</a>
+            <button class="nav-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#menu">Notre Carte</a></li>
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#reservation" class="btn btn-nav">Réserver</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="accueil" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Bienvenue à <span>La Belle Assiette</span></h1>
+            <p>Une cuisine française authentique, des produits frais et de saison</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Découvrir la Carte</a>
+                <a href="#reservation" class="btn btn-secondary">Réserver une Table</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature">
+                <div class="feature-icon">🍽️</div>
+                <h3>Cuisine Raffinée</h3>
+                <p>Des plats préparés avec passion par notre chef étoilé</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🌿</div>
+                <h3>Produits Frais</h3>
+                <p>Ingrédients locaux et de saison sélectionnés avec soin</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🍷</div>
+                <h3>Cave d'Exception</h3>
+                <p>Plus de 200 références de vins français</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Notre Carte</h2>
+                <p>Une sélection de nos plats signatures</p>
+            </div>
+
+            <div class="menu-categories">
+                <button class="menu-tab active" data-category="entrees">Entrées</button>
+                <button class="menu-tab" data-category="plats">Plats</button>
+                <button class="menu-tab" data-category="desserts">Desserts</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Entrées -->
+                <div class="menu-item" data-category="entrees">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=400&h=300&fit=crop" alt="Foie gras maison">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Foie Gras Maison</h3>
+                            <span class="price">18€</span>
+                        </div>
+                        <p>Foie gras mi-cuit, chutney de figues et pain brioché toasté</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="entrees">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=400&h=300&fit=crop" alt="Soupe à l'oignon">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Soupe à l'Oignon Gratinée</h3>
+                            <span class="price">12€</span>
+                        </div>
+                        <p>Recette traditionnelle avec croûtons et gruyère fondu</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="entrees">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?w=400&h=300&fit=crop" alt="Tartare de saumon">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Tartare de Saumon</h3>
+                            <span class="price">16€</span>
+                        </div>
+                        <p>Saumon frais, avocat, agrumes et herbes fraîches</p>
+                    </div>
+                </div>
+
+                <!-- Plats -->
+                <div class="menu-item hidden" data-category="plats">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop" alt="Magret de canard">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Magret de Canard</h3>
+                            <span class="price">28€</span>
+                        </div>
+                        <p>Magret rôti, sauce aux cerises et gratin dauphinois</p>
+                    </div>
+                </div>
+
+                <div class="menu-item hidden" data-category="plats">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=300&fit=crop" alt="Boeuf Bourguignon">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Bœuf Bourguignon</h3>
+                            <span class="price">26€</span>
+                        </div>
+                        <p>Bœuf mijoté au vin rouge, carottes et champignons</p>
+                    </div>
+                </div>
+
+                <div class="menu-item hidden" data-category="plats">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=300&fit=crop" alt="Filet de bar">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Filet de Bar</h3>
+                            <span class="price">32€</span>
+                        </div>
+                        <p>Bar de ligne, risotto aux asperges et beurre blanc</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item hidden" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=400&h=300&fit=crop" alt="Crème brûlée">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Crème Brûlée</h3>
+                            <span class="price">10€</span>
+                        </div>
+                        <p>Crème onctueuse à la vanille de Madagascar</p>
+                    </div>
+                </div>
+
+                <div class="menu-item hidden" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400&h=300&fit=crop" alt="Fondant chocolat">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Fondant au Chocolat</h3>
+                            <span class="price">12€</span>
+                        </div>
+                        <p>Cœur coulant, glace vanille et éclats de noisettes</p>
+                    </div>
+                </div>
+
+                <div class="menu-item hidden" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop" alt="Tarte tatin">
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Tarte Tatin</h3>
+                            <span class="price">11€</span>
+                        </div>
+                        <p>Pommes caramélisées et crème fraîche d'Isigny</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-cta">
+                <a href="#" class="btn btn-primary">Voir la Carte Complète (PDF)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop" alt="Intérieur du restaurant" class="about-img-main">
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=300&h=200&fit=crop" alt="Notre chef" class="about-img-secondary">
+                </div>
+                <div class="about-content">
+                    <h2>Notre Histoire</h2>
+                    <p class="about-intro">Depuis 2010, La Belle Assiette vous accueille dans un cadre chaleureux au cœur de Paris.</p>
+                    <p>Notre chef, Pierre Dubois, formé dans les plus grandes maisons françaises, met son savoir-faire au service d'une cuisine authentique et créative. Chaque plat raconte une histoire, celle de nos terroirs et de nos producteurs locaux.</p>
+                    <p>Nous sélectionnons avec soin nos ingrédients auprès de producteurs engagés pour vous offrir le meilleur de la gastronomie française.</p>
+
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">15</span>
+                            <span class="stat-label">Années d'expérience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">⭐</span>
+                            <span class="stat-label">Étoile Michelin</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50k+</span>
+                            <span class="stat-label">Clients satisfaits</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ce que disent nos clients</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Une expérience culinaire exceptionnelle. Le magret de canard était parfaitement cuit et le service irréprochable."</p>
+                    <div class="testimonial-author">
+                        <strong>Marie L.</strong>
+                        <span>via Google</span>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Notre restaurant préféré pour les grandes occasions. L'ambiance est romantique et les plats sont sublimes."</p>
+                    <div class="testimonial-author">
+                        <strong>Thomas D.</strong>
+                        <span>via TripAdvisor</span>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Le chef a su accommoder mes restrictions alimentaires avec créativité. Merci pour cette attention particulière !"</p>
+                    <div class="testimonial-author">
+                        <strong>Sophie M.</strong>
+                        <span>via TheFork</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation-section">
+        <div class="container">
+            <div class="reservation-grid">
+                <div class="reservation-info">
+                    <h2>Réservez votre table</h2>
+                    <p>Pour une expérience inoubliable, nous vous recommandons de réserver à l'avance.</p>
+
+                    <div class="reservation-contact">
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Par téléphone</strong>
+                                <p>01 42 36 58 74</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>Par email</strong>
+                                <p>reservation@labelleassiette.fr</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="reservation-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" required placeholder="Votre nom">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="06 12 34 56 78">
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Nombre de personnes</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Sélectionner</option>
+                                <option value="1">1 personne</option>
+                                <option value="2">2 personnes</option>
+                                <option value="3">3 personnes</option>
+                                <option value="4">4 personnes</option>
+                                <option value="5">5 personnes</option>
+                                <option value="6">6+ personnes</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Heure</label>
+                            <select id="time" name="time" required>
+                                <option value="">Sélectionner</option>
+                                <option value="12:00">12:00</option>
+                                <option value="12:30">12:30</option>
+                                <option value="13:00">13:00</option>
+                                <option value="13:30">13:30</option>
+                                <option value="19:00">19:00</option>
+                                <option value="19:30">19:30</option>
+                                <option value="20:00">20:00</option>
+                                <option value="20:30">20:30</option>
+                                <option value="21:00">21:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Demande spéciale (optionnel)</label>
+                        <textarea id="message" name="message" rows="3" placeholder="Allergies, occasion spéciale..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Envoyer la demande</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Nous trouver</h2>
+
+                    <div class="info-card">
+                        <h3>📍 Adresse</h3>
+                        <p>25 Rue de la Gastronomie<br>75004 Paris, France</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>🕐 Horaires d'ouverture</h3>
+                        <table class="hours-table">
+                            <tr>
+                                <td>Lundi</td>
+                                <td>Fermé</td>
+                            </tr>
+                            <tr>
+                                <td>Mardi - Vendredi</td>
+                                <td>12h-14h30 / 19h-22h30</td>
+                            </tr>
+                            <tr>
+                                <td>Samedi</td>
+                                <td>12h-15h / 19h-23h</td>
+                            </tr>
+                            <tr>
+                                <td>Dimanche</td>
+                                <td>12h-15h</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>🚇 Accès</h3>
+                        <p>Métro : Hôtel de Ville (lignes 1, 11)<br>
+                        Bus : 67, 69, 76<br>
+                        Parking : Lobau (200m)</p>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.3522219156740665!3d48.85661007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1f06e2b70f%3A0x40b82c3688c9460!2sParis%2C%20France!5e0!3m2!1sfr!2sfr!4v1635000000000!5m2!1sfr!2sfr"
+                        width="100%"
+                        height="400"
+                        style="border:0; border-radius: 12px;"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>La Belle Assiette</h3>
+                    <p>Restaurant français traditionnel depuis 2010. Une cuisine authentique dans un cadre d'exception.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="TripAdvisor">🦉</a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#menu">Notre Carte</a></li>
+                        <li><a href="#apropos">À Propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                        <li><a href="#">Plan du site</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Recevez nos actualités et offres spéciales</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email" required>
+                        <button type="submit">→</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 La Belle Assiette. Tous droits réservés.</p>
+                <p class="credit">Site créé par <a href="#">Ton Nom - Développeur Web Freelance</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
